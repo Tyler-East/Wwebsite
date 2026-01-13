@@ -1,0 +1,65 @@
+body{
+    color: white;
+    background: gray;
+    font-family: Helvetica, sans-serif, arial;
+    margin: 0;
+}
+header{
+    text-align: center;
+}
+header p{
+    border: 2px dashed lightgreen;
+}
+nav{
+    font: arial;
+    background: black;
+    text-align: center;
+    padding: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+    background-color: lightgreen;
+}
+section{
+    padding: 15px;
+}
+h2{
+    color: lightgreen;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: lightgray;
+}
+td, th{
+    border: 2px solid ivory;
+    color: black;
+    height: 30px;
+}
+th{
+    background-color: black;
+    color: lightgreen;
+    height: 50px;
+}
+tr:nth-child(even){
+    background-color: gray;
+}
+footer{
+    text-align: center;
+    background-color: lightgray;
+    padding: 8px;
+    font-family: Helvetica, sans-serif, arial;
+    color: black;
+}
+img{
+    height: 290px;
+    width: auto;
+    border: outset 4px black;
+    border-radius: 50px;
+}
